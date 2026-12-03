@@ -1,4 +1,14 @@
- {
-    background-color: #000
+* {
     margin: 0;
+    padding: 0;
+    box-sizing: bordoer-box;
+}
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    colour: #fff;
+    background-colour: #000
 }
