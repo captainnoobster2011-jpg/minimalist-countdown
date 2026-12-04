@@ -13,3 +13,31 @@ body {
     color: #fff;
     background-color: #0f1114;
 }
+
+.clock{
+    text-align: center;
+    padding: 48px 5vw;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 28px;
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3,);
+}
+
+.time{
+    font-size: clamp(2rem, 10vh, 6rem);
+    font-weight: 700;
+    font-variant-numeric: tabular-nums;
+}
+
+#period{
+    font-size:0.35em;
+    margin-left: 6px;
+}
+
+#date {
+    margin-top: 12px;
+    font-size: 1.2rem;
+    opacity:0.6;
+}
