@@ -1,7 +1,7 @@
 * {
     margin: 0;
     padding: 0;
-    box-sizing: bordoer-box;
+    box-sizing: border-box;
 }
 body {
     min-height: 100vh;
@@ -14,7 +14,7 @@ body {
     background-color: #0f1114;
 }
 
-.clock{
+.clock {
     text-align: center;
     padding: 48px 5vw;
     background: rgba(255,255,255,0.05);
@@ -22,16 +22,16 @@ body {
     border-radius: 28px;
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3,);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
 }
 
-.time{
-    font-size: clamp(2rem, 10vh, 6rem);
+.time {
+    font-size: clamp(2rem, 10vw, 8vmin);
     font-weight: 700;
     font-variant-numeric: tabular-nums;
 }
 
-#period{
+#period {
     font-size:0.35em;
     margin-left: 6px;
 }
