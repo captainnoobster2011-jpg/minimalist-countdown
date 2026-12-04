@@ -19,7 +19,11 @@ function updateClock(){
     minutesEl.textContent = pad(minutes);
     secondsEl.textContent = pad(seconds);
     periodEl.textContent = period;
-    dateEl.textContent = now.toLocaleDateString("en-US", { weeekday: "Long", moth: "Long", day: "numeric",});
+    dateEl.textContent = now.toLocaleDateString("en-US", { 
+        weekday: "Long", 
+        month: "Long", 
+        day: "numeric",
+    });
 
 }
 
